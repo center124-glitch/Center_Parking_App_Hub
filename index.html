@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <!--
-  SBK Parking Center Hub v8 (Single-file Web App)
+  SBK Parking Center Hub v9 (Single-file Web App)
+  v9:  เพิ่มแอป Violation Notice System
   v8:  PC ลดขนาดการ์ด/ส่วนต้อนรับ ให้เห็นทุกแอปในหน้าเดียว
   v7:  เพิ่มแอป Carpark Service Report
   v6: แก้ Logic/Edge cases + Error Handling ครบ, แก้กระพริบตอนเลื่อนบน iOS, รองรับ Safe Area/รอยบากทุกด้าน,
@@ -414,7 +415,8 @@ const RAW_APPS = [
   {name:'Staff Vehicle Form',desc:'ฟอร์มบันทึกข้อมูลรถพนักงาน',url:B1+'SBK-Staff-Vehicle-Form/',icon:'🚗',cat:'form',g:['#f97316','#db2777']},
   {name:'Staff Vehicle Dashboard',desc:'สรุปข้อมูลรถพนักงาน',url:B1+'SBK-Staff-Vehicle-Dashboard/',icon:'📈',cat:'dash',g:['#a855f7','#ec4899']},
   {name:'Car Database Pro',desc:'ฐานข้อมูลรถยนต์ ค้นหาและตรวจสอบ',url:B1+'Car_Dadabase_Pro/',icon:'🗂️',cat:'data',g:['#6366f1','#0ea5e9']},
-  {name:'Carpark Service Report',desc:'สรุปรายงาน Service ช่วยเหลือลูกค้า',url:B1+'Carpark-Service-Report/',icon:'🛎️',cat:'dash',g:['#0d9488','#2563eb']}
+  {name:'Carpark Service Report',desc:'สรุปรายงาน Service ช่วยเหลือลูกค้า',url:B1+'Carpark-Service-Report/',icon:'🛎️',cat:'dash',g:['#0d9488','#2563eb']},
+  {name:'Violation Notice System',desc:'ระบบแจ้งเตือนการทำผิดระเบียบศูนย์',url:B1+'Violation-Notice-System/',icon:'⚠️',cat:'form',g:['#eab308','#dc2626']}
 ];
 /* ตรวจข้อมูลแอปก่อนใช้: URL ต้องเป็น https และหมวดต้องมีอยู่จริง (กันพิมพ์ผิดตอนเพิ่มแอปใหม่แล้วการ์ดพัง) */
 const HEX = /^#[0-9a-f]{3,8}$/i;
