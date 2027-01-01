@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <!--
   SBK Parking Center Hub v9 (Single-file Web App)
+  ปรับปรุง 1 ม.ค. 2570: เพิ่ม Carpark Service Report
   ปรับปรุง 31 ธ.ค. 2569 (2): แตะการ์ด = เปิดแอปเป็นหน้าใหม่ทันที แอปรวมเปิดค้างไว้ ปิดแอปแล้วกลับมาหน้าหลักเลย
   ปรับปรุง 31 ธ.ค. 2569: ฉากประจำแอปชุดสีเดียวกันทั้งหน้าโลโก้/ม่านก่อนเข้าแอป/แดชบอร์ด เลื่อนขึ้นจากด้านล่าง + วันที่และเวลาแบบมีสีสัน
   v9: อนิเมชันม่านสีสันเลื่อนขึ้นจากด้านล่าง (สีตามการ์ด + ไอคอน/ชื่อแอป) ก่อนเข้าแอปจริง
@@ -456,7 +457,8 @@ const RAW_APPS = [
   {name:'Staff Vehicle Form',desc:'ฟอร์มบันทึกข้อมูลรถพนักงาน',url:B1+'SBK-Staff-Vehicle-Form/',icon:'🚗',cat:'form',g:['#f97316','#db2777']},
   {name:'Staff Vehicle Dashboard',desc:'สรุปข้อมูลรถพนักงาน',url:B1+'SBK-Staff-Vehicle-Dashboard/',icon:'📈',cat:'dash',g:['#a855f7','#ec4899']},
   {name:'Car Database Pro',desc:'ฐานข้อมูลรถยนต์ ค้นหาและตรวจสอบ',url:B1+'Car_Dadabase_Pro/',icon:'🗂️',cat:'data',g:['#6366f1','#0ea5e9']},
-  {name:'Violation Notice System',desc:'บันทึกการแจ้งเตือนการทำผิดระเบียบศูนย์',url:B1+'Violation-Notice-System/',icon:'⚠️',cat:'form',g:['#f59e0b','#dc2626']}
+  {name:'Violation Notice System',desc:'บันทึกการแจ้งเตือนการทำผิดระเบียบศูนย์',url:B1+'Violation-Notice-System/',icon:'⚠️',cat:'form',g:['#f59e0b','#dc2626']},
+  {name:'Carpark Service Report',desc:'บันทึกและสรุปยอดบริการช่วยเหลือลูกค้า',url:B1+'Carpark-Service-Report/',icon:'🤝',cat:'form',g:['#db2777','#7c3aed']}
 ];
 /* ตรวจข้อมูลแอปก่อนใช้: URL ต้องเป็น https และหมวดต้องมีอยู่จริง (กันพิมพ์ผิดตอนเพิ่มแอปใหม่แล้วการ์ดพัง) */
 const HEX = /^#[0-9a-f]{3,8}$/i;
